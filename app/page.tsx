@@ -1,5 +1,6 @@
-import { Header } from "../components/Header";
-import { HeroSection } from "../components/HeroSection";
+import { Layout } from "../components/Layout";
+import { TimelineSection } from "../components/TimelineSection";
+import "../styles/page.scss";
 
 export const metadata = {
   title: "Jun Sheng | Frontend Developer Portfolio",
@@ -24,11 +25,11 @@ export const metadata = {
     title: "Jun Sheng | Frontend Developer Portfolio",
     description:
       "Frontend Developer specializing in scalable web and mobile applications with React, Next.js, Vue, and TypeScript.",
-    url: "https://your-domain.com", // change this
+    url: "https://spoonlyscan.com",
     siteName: "Jun Sheng Portfolio",
     images: [
       {
-        url: "/images/hero-image.png", // or og-image.png
+        url: "/images/hero-image.png",
         width: 1200,
         height: 630,
         alt: "Jun Sheng - Frontend Developer",
@@ -54,9 +55,8 @@ export const metadata = {
 
 export default function Home() {
   return (
-    <>
-      <Header />
-      <HeroSection />
-    </>
+    <Layout>
+      <TimelineSection />
+    </Layout>
   );
 }

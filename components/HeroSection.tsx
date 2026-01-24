@@ -1,13 +1,8 @@
 import "../styles/HeroSection.scss";
-import HAHA from "../public/images/hero-image.png";
-import Image from "next/image";
 
 export const HeroSection = () => {
   return (
     <section className="hero">
-      <div className="hero-img">
-        <Image className="img" src={HAHA} alt="Jun Sheng" />
-      </div>
       <div className="content">
         <h1>Hi, I'm Jun Sheng</h1>
         <h2>Frontend / Fullstack Developer</h2>
