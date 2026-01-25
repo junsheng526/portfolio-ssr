@@ -41,7 +41,7 @@ export const Header = () => {
         </h1>
         <h2 className="header-subtitle">Frontend Engineer</h2>
         <p className="header-description">
-          I’m focusing on frontend enineering, clean architecture, maintainable
+          I’m focusing on frontend engineering, clean architecture, maintainable
           code, and great user experience.
         </p>
         <nav className="nav">
