@@ -1,4 +1,6 @@
 import "../styles/AboutSection.scss";
+import PROFILE_IMAGE from "../public/images/hero-image.png";
+import Image from "next/image";
 
 export const AboutSection = () => (
   <section id="about" className="aboutSection" aria-label="About me">
@@ -6,6 +8,9 @@ export const AboutSection = () => (
       <h2 className="heading">About</h2>
     </div>
     <div>
+      <div className="img-container">
+        <Image className="img" src={PROFILE_IMAGE} alt="Jun Sheng" />
+      </div>
       <p className="paragraph">
         I’m a front-end developer with experience building scalable web and
         mobile applications across fintech, banking, and enterprise

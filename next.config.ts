@@ -1,8 +1,12 @@
+import path from "path";
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
   reactCompiler: true,
+  sassOptions: {
+    includePaths: [path.join(__dirname, "styles")],
+    additionalData: `@use "base/main" as *;`,
+  },
 };
 
 export default nextConfig;

@@ -2,7 +2,6 @@ import { AboutSection } from "../components/AboutSection";
 import { Footer } from "../components/Footer";
 import { Layout } from "../components/Layout";
 import { TimelineSection } from "../components/TimelineSection";
-import "../styles/page.scss";
 
 export const metadata = {
   title: "Jun Sheng | Frontend Developer Portfolio",
@@ -27,7 +26,7 @@ export const metadata = {
     title: "Jun Sheng | Frontend Developer Portfolio",
     description:
       "Frontend Developer specializing in scalable web and mobile applications with React, Next.js, Vue, and TypeScript.",
-    url: "https://spoonlyscan.com",
+    url: "https://www.junshengdev.com/",
     siteName: "Jun Sheng Portfolio",
     images: [
       {

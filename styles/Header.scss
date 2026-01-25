@@ -56,7 +56,6 @@
   font-weight: 700;
   letter-spacing: -0.02em;
   color: #e2e8f0;
-  line-height: 1;
 
   @media (min-width: 640px) {
     font-size: 3rem; // sm:text-5xl
@@ -84,7 +83,7 @@
   margin-top: 1rem;
   max-width: 20rem;
   line-height: 1.625;
-  color: #94a3b8;
+  color: $primary-color;
 }
 
 /* ========== NAVIGATION ========== */
@@ -175,7 +174,7 @@
 
 .social-link {
   display: block;
-  color: #94a3b8;
+  color: $primary-color;
   transition: color 0.2s ease;
   &:hover {
     color: #e2e8f0; // hover:text-slate-200
