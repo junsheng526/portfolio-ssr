@@ -36,17 +36,16 @@
 /* ========== LEFT SIDE HEADER COLUMN ========== */
 
 .header {
-  padding-top: 6rem;
-  position: fixed;
   display: flex;
   flex-direction: column;
-  height: 100vh;
   justify-content: space-between;
 
   @media (min-width: 1024px) {
+    position: fixed;
     width: 48%;
     padding-top: 6rem;
     padding-bottom: 6rem;
+    height: 100vh;
   }
 }
 
@@ -191,10 +190,10 @@
 /* ========== RIGHT SIDE CONTENT COLUMN ========== */
 
 .main-content {
+  padding-top: 6rem;
   @media (min-width: 1024px) {
     margin-left: 48%;
     width: 52%;
-    padding-top: 6rem;
     padding-bottom: 6rem;
   }
 }

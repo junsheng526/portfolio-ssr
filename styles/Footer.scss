@@ -1,0 +1,25 @@
+.footer {
+  max-width: 28rem;
+  padding-bottom: 4rem;
+  font-size: 0.875rem;
+  color: #64748b;
+  @media (min-width: 640px) {
+    padding-bottom: 0;
+  }
+}
+
+.footer-text {
+  color: #64748b;
+  text-align: justify;
+}
+
+.footer-link {
+  font-weight: 500;
+  color: #94a3b8;
+  text-decoration: none;
+  transition: color 0.2s;
+  &:hover,
+  &:focus-visible {
+    color: #2dd4bf;
+  }
+}

@@ -15,15 +15,7 @@ const timelineData: TimelineItem[] = [
     title: "Specialist, Front-End Developer",
     company: "TNG Digital",
     companyUrl: "https://www.touchngo.com.my/ewallet/",
-    description: `
-      \nDeveloped and maintained scalable web applications using Vue.js (Vue 2 & 3) with TypeScript, Vite, and Webpack, adapting to both legacy and modern project requirements.
-      \nImplemented Micro-Frontend architecture to enable modular, independently deployable features across multiple teams.
-      \nUtilized Pinia and Vuex for state management, depending on project architecture and version compatibility.
-      \nWrote unit and integration tests using Vitest to ensure code quality, maintainability, and test coverage.
-      \nBuilt and maintained custom internal libraries, shared component libraries, and boilerplate setups to standardize development and speed up onboarding.
-      \nFollowed Agile methodologies with tools like Jira for sprint planning and task tracking, and Confluence for technical documentation and team collaboration.
-      \nActively participated in daily standups, sprint reviews, and retrospectives to promote continuous improvement and transparency.
-      `,
+    description: `Develop scalable Vue.js (Vue 2 & 3) applications with TypeScript across legacy and modern architectures. Contribute to a Micro-Frontend ecosystem, shared libraries, and robust testing with Vitest to ensure maintainability and quality. Collaborate in Agile teams using Jira and Confluence to deliver modular, production-ready features.`,
     tags: [
       "JavaScript",
       "TypeScript",
@@ -43,15 +35,7 @@ const timelineData: TimelineItem[] = [
     title: "Web Application Developer",
     company: "Cyber Village",
     companyUrl: "https://www.cyber-village.net/",
-    description: `
-      \nParticipated in the revamp of a banking mobile application, migrating from Angular/Ionic to React Native for improved performance, native UX, and cross-platform efficiency.
-      \nRe-architected the application with a scalable React Native structure, applying best practices in component organization, navigation, and styling.
-      \nIntegrated Redux for state management and used Redux-Saga for handling complex asynchronous workflows and side effects.
-      \nEnsured seamless feature parity during migration by analyzing and replicating key business logic and user flows.
-      \nWorked closely with UI/UX teams to modernize the design and deliver a consistent experience across iOS and Android platforms.
-      \nCollaborated with backend engineers to ensure secure API integration, data flow, and adherence to banking compliance standards.
-      \nFocused on code maintainability, modularization, and performance optimization to ensure long-term scalability.
-      `,
+    description: `Helped migrate a banking mobile app from Angular/Ionic to React Native, improving performance and cross-platform experience. Built a scalable architecture using Redux and Redux-Saga while ensuring secure API integration and feature parity. Worked closely with designers and backend engineers to deliver a consistent, high-quality product.`,
     tags: [
       "JavaScript",
       "TypeScript",
@@ -68,13 +52,7 @@ const timelineData: TimelineItem[] = [
     title: "Internship Web Application Developer",
     company: "Cyber Village",
     companyUrl: "https://www.cyber-village.net/",
-    description: `
-      \nContributed to the development and maintenance of a banking mobile application built with Angular and Ionic, primarily focusing on implementing change requests (CRs) and fixing bugs to improve user experience and app stability.
-      \nWorked on a legacy JSP-based web application, collaborating on both frontend updates and Java backend logic enhancements.
-      \nGained hands-on experience with RESTful APIs, integrating frontend and backend components to ensure smooth data flow and user interactions.
-      \nAssisted in debugging, testing, and optimizing code across the full stack to support new features and maintain performance.
-      \nParticipated in code reviews and Agile team meetings, improving understanding of development workflows and real-world SDLC processes.
-      `,
+    description: `Supported development of a banking app using Angular and Ionic by implementing change requests and fixing bugs. Assisted with a legacy JSP system and RESTful API integrations to maintain smooth frontend–backend communication. Gained hands-on experience with debugging, testing, and Agile team workflows.`,
     tags: [
       "JavaScript",
       "TypeScript",
@@ -91,13 +69,7 @@ const timelineData: TimelineItem[] = [
     title: "Bachelor of Computer Science (Hons) Software Engineering",
     company: "TARUMT",
     companyUrl: "https://www.tarc.edu.my/",
-    description: `
-      \nContributed to the development and maintenance of a banking mobile application built with Angular and Ionic, primarily focusing on implementing change requests (CRs) and fixing bugs to improve user experience and app stability.
-      \nWorked on a legacy JSP-based web application, collaborating on both frontend updates and Java backend logic enhancements.
-      \nGained hands-on experience with RESTful APIs, integrating frontend and backend components to ensure smooth data flow and user interactions.
-      \nAssisted in debugging, testing, and optimizing code across the full stack to support new features and maintain performance.
-      \nParticipated in code reviews and Agile team meetings, improving understanding of development workflows and real-world SDLC processes.
-      `,
+    description: `Earned a Bachelor of Computer Science (Hons) in Software Engineering with strong foundations in full-stack development and system design. Completed team-based projects covering web and mobile applications while applying SDLC, QA, and project management practices.`,
     tags: [
       "Mobile Application Development",
       "Software Development Life Cycle (SDLC)",
@@ -110,7 +82,7 @@ const timelineData: TimelineItem[] = [
 export const TimelineSection = () => {
   return (
     <section
-      id="experience"
+      id="timeline"
       className="timeline-section"
       aria-label="Work experience"
     >
@@ -165,6 +137,33 @@ export const TimelineSection = () => {
             </li>
           ))}
         </ol>
+      </div>
+      <div className="timeline-resume-link">
+        <a
+          className="resume-link"
+          href="/Resume.pdf"
+          target="_blank"
+          rel="noreferrer noopener"
+          aria-label="View Full Résumé (opens in a new tab)"
+        >
+          View Full
+          <span className="resume-link-label">
+            Résumé
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              viewBox="0 0 20 20"
+              fill="currentColor"
+              className="resume-link-icon"
+              aria-hidden="true"
+            >
+              <path
+                fillRule="evenodd"
+                d="M5.22 14.78a.75.75 0 001.06 0l7.22-7.22v5.69a.75.75 0 001.5 0v-7.5a.75.75 0 00-.75-.75h-7.5a.75.75 0 000 1.5h5.69l-7.22 7.22a.75.75 0 000 1.06z"
+                clipRule="evenodd"
+              />
+            </svg>
+          </span>
+        </a>
       </div>
     </section>
   );

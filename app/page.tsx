@@ -1,3 +1,5 @@
+import { AboutSection } from "../components/AboutSection";
+import { Footer } from "../components/Footer";
 import { Layout } from "../components/Layout";
 import { TimelineSection } from "../components/TimelineSection";
 import "../styles/page.scss";
@@ -56,7 +58,9 @@ export const metadata = {
 export default function Home() {
   return (
     <Layout>
+      <AboutSection />
       <TimelineSection />
+      <Footer />
     </Layout>
   );
 }

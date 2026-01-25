@@ -1,7 +1,38 @@
 "use client";
+
+import { useEffect, useState } from "react";
 import "../styles/Header.scss";
 
 export const Header = () => {
+  const [activeId, setActiveId] = useState("about");
+
+  useEffect(() => {
+    const sectionIds = ["about", "timeline", "projects"];
+    const sections = sectionIds
+      .map((id) => document.getElementById(id))
+      .filter(Boolean);
+
+    if (sections.length === 0) return;
+
+    const handleScroll = () => {
+      let current = sectionIds[0];
+      for (const id of sectionIds) {
+        const section = document.getElementById(id);
+        if (section) {
+          const rect = section.getBoundingClientRect();
+          if (rect.top <= 120) {
+            current = id;
+          }
+        }
+      }
+      setActiveId(current);
+    };
+
+    window.addEventListener("scroll", handleScroll, { passive: true });
+    handleScroll();
+    return () => window.removeEventListener("scroll", handleScroll);
+  }, []);
+
   return (
     <div className="header">
       <div>
@@ -16,23 +47,33 @@ export const Header = () => {
         <nav className="nav">
           <ul className="nav-list">
             <li>
-              <a className="nav-link active" href="#about">
+              <a
+                className={`nav-link${activeId === "about" ? " active" : ""}`}
+                href="#about"
+              >
                 <span className="nav-indicator"></span>
                 <span className="nav-text">About</span>
               </a>
             </li>
             <li>
-              <a className="nav-link" href="#experience">
+              <a
+                className={`nav-link${activeId === "timeline" ? " active" : ""}`}
+                href="#timeline"
+              >
                 <span className="nav-indicator"></span>
-                <span className="nav-text">Experience</span>
+                <span className="nav-text">Timeline</span>
               </a>
             </li>
-            <li>
-              <a className="nav-link" href="#projects">
+            {/* TODO: Add Projects section back in the future */}
+            {/* <li>
+              <a
+                className={`nav-link${activeId === "projects" ? " active" : ""}`}
+                href="#projects"
+              >
                 <span className="nav-indicator"></span>
                 <span className="nav-text">Projects</span>
               </a>
-            </li>
+            </li> */}
           </ul>
         </nav>
       </div>

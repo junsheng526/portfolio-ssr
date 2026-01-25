@@ -1,0 +1,183 @@
+.aboutSection {
+  margin-bottom: 4rem;
+  scroll-margin-top: 4rem;
+  @media (min-width: 768px) {
+    margin-bottom: 6rem;
+  }
+  @media (min-width: 1024px) {
+    margin-bottom: 9rem;
+    scroll-margin-top: 6rem;
+  }
+}
+
+.stickyHeader {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  margin-left: -1.5rem;
+  margin-bottom: 1rem;
+  width: 100vw;
+  background: rgba(15, 23, 42, 0.75);
+  padding: 1.25rem 1.5rem;
+  backdrop-filter: blur(4px);
+  @media (min-width: 768px) {
+    margin-left: -3rem;
+    padding: 1.25rem 3rem;
+  }
+  @media (min-width: 1024px) {
+    position: relative;
+    top: auto;
+    margin-left: auto;
+    width: 100%;
+    padding: 0;
+    opacity: 0;
+  }
+}
+
+.heading {
+  font-size: 0.875rem;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: #e2e8f0;
+  @media (min-width: 1024px) {
+    display: none;
+  }
+}
+
+.paragraph {
+  margin-bottom: 1rem;
+  text-align: justify;
+}
+
+.link {
+  font-weight: 500;
+  color: #e2e8f0;
+  text-decoration: none;
+  transition: color 0.2s;
+  &:hover,
+  &:focus-visible {
+    color: #2dd4bf;
+  }
+}
+
+.korokGroup {
+  display: inline-flex;
+  font-weight: 500;
+  color: #e2e8f0;
+  cursor: pointer;
+  @media (min-width: 1024px) {
+    cursor: url("/images/koroks/Elma.png"), pointer;
+  }
+}
+.srOnly {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+.korokK {
+  transition:
+    color 75ms,
+    transform 75ms;
+}
+.korokO {
+  transition:
+    color 75ms 50ms,
+    transform 75ms 50ms;
+}
+.korokR {
+  transition:
+    color 75ms 75ms,
+    transform 75ms 75ms;
+}
+.korokO2 {
+  transition:
+    color 75ms 100ms,
+    transform 75ms 100ms;
+}
+.korokK2 {
+  transition:
+    color 75ms 125ms,
+    transform 75ms 125ms;
+}
+.korokSpace {
+  transition:
+    color 75ms 150ms,
+    transform 75ms 150ms;
+}
+.korokS {
+  transition:
+    color 75ms 175ms,
+    transform 75ms 175ms;
+}
+.korokE {
+  transition:
+    color 75ms 200ms,
+    transform 75ms 200ms;
+}
+.korokE2 {
+  transition:
+    color 75ms 225ms,
+    transform 75ms 225ms;
+}
+.korokD {
+  transition:
+    color 75ms 250ms,
+    transform 75ms 250ms;
+}
+.korokS2 {
+  transition:
+    color 75ms 275ms,
+    transform 75ms 275ms;
+}
+
+.korokGroup:hover .korokK {
+  color: #f87171;
+  transform: translateY(-1px);
+}
+.korokGroup:hover .korokO {
+  color: #fb923c;
+  transform: translateY(-1px);
+}
+.korokGroup:hover .korokR {
+  color: #fde68a;
+  transform: translateY(-1px);
+}
+.korokGroup:hover .korokO2 {
+  color: #a3e635;
+  transform: translateY(-1px);
+}
+.korokGroup:hover .korokK2 {
+  color: #22c55e;
+  transform: translateY(-1px);
+}
+.korokGroup:hover .korokSpace {
+  color: #14b8a6;
+  transform: translateY(-1px);
+}
+.korokGroup:hover .korokS {
+  color: #06b6d4;
+  transform: translateY(-1px);
+}
+.korokGroup:hover .korokE {
+  color: #0ea5e9;
+  transform: translateY(-1px);
+}
+.korokGroup:hover .korokE2 {
+  color: #6366f1;
+  transform: translateY(-1px);
+}
+.korokGroup:hover .korokD {
+  color: #8b5cf6;
+  transform: translateY(-1px);
+}
+.korokGroup:hover .korokS2 {
+  color: #a21caf;
+  transform: translateY(-1px);
+}
